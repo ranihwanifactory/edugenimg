@@ -1,0 +1,5 @@
+{
+  "name": "EduGen AI (Nano Banana)",
+  "description": "An educational image generator for students using the Nano Banana (Gemini Flash Image) model. Create diagrams, historical scenes, and artistic concepts for learning.",
+  "requestFramePermissions": []
+}
